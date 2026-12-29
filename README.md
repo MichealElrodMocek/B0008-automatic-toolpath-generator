@@ -1,4 +1,4 @@
-# autopath
+# B0008 · autopath
 
 A toolpath generator for 3-axis CNC milling. autopath takes an STL model, slices it into layers, works out which material has to be removed at each depth, and writes 2.5D roughing toolpaths as G-code.
 
@@ -35,8 +35,8 @@ This repo uses [Git LFS](https://git-lfs.com/) for `*.stl` and `*.gcode` files. 
 
 ```sh
 git lfs install
-git clone https://github.com/MichealElrodMocek/autopath.git
-cd autopath
+git clone https://github.com/MichealElrodMocek/B0008-autopath.git
+cd B0008-autopath
 ```
 
 If you cloned without LFS, the mesh files will be small text pointers. Run `git lfs pull` to download the real files.
